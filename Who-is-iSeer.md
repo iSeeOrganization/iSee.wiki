@@ -1,0 +1,7 @@
+- iSeer is one who is annotating/tagging/categorizing entities in a given iSee.
+- There could be many iSeers for a given iSee.
+- iSeer could be human, non-human, machine or an alien.
+- Different iSeer could have different roles and rights.
+- iSeer's name/id should be ideally unique for a given iSee.
+  - Guess, making username universally unique would be ideal.
+- A POV casted by a user for a given U can be written as ```Username#POVName```. Here ```Username``` part determines iSeers name/id.
