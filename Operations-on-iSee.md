@@ -1,25 +1,25 @@
 NOTE : For now used Javascript code to illustrate. Feel free to imagine the syntax in your language.
 
 ##### Create iSee
-```
+```javascript
 myiSee = new iSEE();
 ```
 or
-```
+```javascript
 myiSee = iSEE.create();
 ```
 
 Once created following operations should be possible. This operations basically forms the API for iSee system.
 
 1. ##### Define Entity Pool.
-```
+```javascript
 myiSee.defineEnityPool();
 ```
 	- Adding entity pool means what ?
 		- iSee don't deal with real resources/entities. Instead, it deals with the links made to those entities. Even the final result set is not the real entities but only links to them.
 		- However, defining an entity pool limits the kind of entities the iSee system is trying to deal. One can have all the possible URLs ( from entire WWW ) as entity list in which case all the possible entities that one can categorize/tag could be a webpage or a .pdf file or video or sound or JSON representaion. Basically any MIME type. Since, iSee system would be only dealing with URL/URIs we won't have to worry about the actual size of the entity. Simplest way to define an entity pool in this case would be.
 				
-		``` 
+		```javascript
 		function resolve(str) {
 			return str;
 		}
@@ -27,7 +27,7 @@ myiSee.defineEnityPool();
 			 
 		- As shown in above code while defining the entity pool, we provide a way for iSee system to return a link for a given unique string. If that link is actualized one is expected to get hands on the real entity. We can have simple mapper function which takes some string as argument and returns valid URL. e.g To make Youtube videos ( and only Youtube videos) our entity pool we can simply write a function as follwing 
 		
-		``` 
+		```javascript
 		function resolve(str) {
 			return 'http://www.youtube.com/watch?v=' + str;
 		}
@@ -35,9 +35,9 @@ myiSee.defineEnityPool();
 		- Note, ```[]``` is resolving operator. ```[9bZkp7q19f0]``` would give you ```'http://www.youtube.com/watch?v=9bZkp7q19f0'```.
 
 2. ##### Add root ```U```
- ```
+ ```javascript
  myiSee.defineRoot(iSEE.creteEmptySet());
-```
+ ```
 
 3. ##### Add an entity to root ```U```.
 4. ##### Cast a ```POV``` with ```POVName```.
