@@ -69,12 +69,10 @@ LengthOfWord:1  LengthOfWord:2      3          4          5                n
 	```
 	U[Samyak#LengthOfWord:1] -> {'a',…}
 	```
-
-	Also, if the iSeer is implicit it can be simply written as
-
- 	```
-	U[LengthOfWord:1] -> {[5],…}
-	```
+- Also, if the iSeer is implicit it can be simply written as following.
+```
+U[LengthOfWord:1] -> {[5],…}
+```
 - Please note,
 
  	```
