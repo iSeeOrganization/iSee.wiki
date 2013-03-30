@@ -1,0 +1,13 @@
+- Even when another URL is added it doesn't affect the overall iSee system. 
+	- One can add as many entity as one wishes.
+	- One need not cast POV to all entities. Annonating the entity is not mandatory.
+- Similarly, deleting entity will not affect the overall iSee system.
+- Adding ```POV``` is possible anytime.
+- Removing ```POV``` is possible anytime.
+- Editing ```POV``` 
+	- Renaming a ```POVName``` is possible. Doesn't need to change the possible value  range
+	- Adding one more possible value to ```POVValue``` is possible. 
+	- Removing a possible value from a set of ```POVValue``` is possible.
+- Merging
+- Mounting another iSee structure to existing iSee structure
+- Clip an iSee structure from existing iSee structure
