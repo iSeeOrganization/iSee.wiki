@@ -1,4 +1,5 @@
 iSee is ...
+- a school of thought. Actually.
 - a set of notions ( loose and independent of each other ) that once bound together can help us better organize our data.
 - is opiniated, may be.
 - about giving value to point of view and beholder of point of view.
