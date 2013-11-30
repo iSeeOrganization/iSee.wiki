@@ -14,4 +14,4 @@ iSee is ...
 - a data structure that can be ideally created/represented/formulated in primary memory, secondary storage, specialized processors, out in tangible world, on paper, in minds of humans, in different kind of computing paradigms and their implementations
 - Is iSee be called a pattern ? or prot-pattern or patlets ?
 - Can be first developed in lines with https://github.com/minad/moneta. 
-   >a unified interface to key/value stores 
+   >a unified interface to key/value stores . Here the stress would be on being interface to rest of the implementation with common syntax to rule them all.
