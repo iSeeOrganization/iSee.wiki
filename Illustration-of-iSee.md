@@ -78,7 +78,7 @@ LengthOfWord:1  LengthOfWord:2      3          4          5                n
  	```
 	U[*#*:*] -> {[1],[2],[3]…,[n]} 
 	```
-	i.e. ```U[*#*:*]``` is  ```U```.
+	i.e. ```U[*#*:*]``` is  root ```U```.
 	
 
 #### Casting POV with vowelness of first letter as criterion
