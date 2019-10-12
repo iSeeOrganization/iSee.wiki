@@ -70,9 +70,9 @@ LengthOfWord:1  LengthOfWord:2      3          4          5                n
 	U[Samyak#LengthOfWord:1] -> {'a',…}
 	```
 - Also, if the iSeer is implicit it can be simply written as following.
-```
-U[LengthOfWord:1] -> {[5],…}
-```
+ 	```
+ 	U[LengthOfWord:1] -> {[5],…}
+ 	```
 - Please note,
 
  	```
@@ -81,7 +81,7 @@ U[LengthOfWord:1] -> {[5],…}
 	i.e. ```U[*#*:*]``` is  ```U```.
 	
 
-####Casting POV with vowelness of first letter as criterion
+#### Casting POV with vowelness of first letter as criterion
 - Let's cast upon another POV. This POV annonate the word if it start with vowel or not.
 
 ##### As Diagram,
