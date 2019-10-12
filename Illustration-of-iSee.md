@@ -28,7 +28,7 @@ U = {[1], [2], [3], ..., [n]}
 ```
 ### Casting POVs
 
-####Casting POV with length of the word as criterion
+#### Casting POV with length of the word as criterion
 
 - One of POV we cast initially is ```LengthOfWord```.
   - Since it has been casted by ```Samyak```, it can be also told to be ```Samyak#LengthOfWord```.
