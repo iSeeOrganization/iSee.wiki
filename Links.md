@@ -1,0 +1,5 @@
+Links that are anyway related to iSee. Be it theory, formalization, system development, usecases and what not.
+
+
+#### Usecases
+* https://news.ycombinator.com/item?id=21310030
