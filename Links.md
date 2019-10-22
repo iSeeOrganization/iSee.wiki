@@ -3,3 +3,6 @@ Links that are anyway related to iSee. Be it theory, formalization, system devel
 
 #### Usecases
 * https://news.ycombinator.com/item?id=21310030
+
+#### Other
+* https://github.com/aquametalabs/aquameta
