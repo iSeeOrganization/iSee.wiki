@@ -15,3 +15,4 @@ iSee is ...
 - Is iSee be called a pattern ? or proto-pattern or [patlets](https://sites.google.com/a/scrumplop.org/published-patterns/book-outline/patlets) ?
 - Can be first developed in lines with https://github.com/minad/moneta. 
    >a unified interface to key/value stores . Here the stress would be on being interface to rest of the implementation with common syntax to rule them all.
+- It has ABC spirit (Always be categorizing) - Said, in the same vein as in ABC (Always be closing) and ABC (Always be categorizing). We all want to manage better and categorization is wonderful tool.
