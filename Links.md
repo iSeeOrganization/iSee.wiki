@@ -7,3 +7,4 @@ Links that are anyway related to iSee. Be it theory, formalization, system devel
 #### Other
 * https://github.com/aquametalabs/aquameta
 * https://github.com/brendoncarroll/webfs
+* https://www.ribbonfarm.com/2019/12/17/mediating-consent/
